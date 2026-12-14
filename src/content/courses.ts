@@ -126,7 +126,7 @@ export const coursesData: readonly Course[] = [
     "eyebrow": "COURSES / LIVE, INSTRUCTOR-LED",
     "summary": "Design websites that feel clear, look distinctive and work beautifully on every screen.",
     "cardSummary": "Create responsive, accessible websites with confidence.",
-    "cardMeta": "8 weeks · 28 Sep 2026 · Live online",
+    "cardMeta": "12 weeks · 1 Jan 2026 · Live online & offline",
     "badge": [
       "LEARN BY DOING",
       "Live sessions + real projects"
@@ -184,7 +184,7 @@ export const coursesData: readonly Course[] = [
     "eyebrow": "COURSES / LIVE, INSTRUCTOR-LED",
     "summary": "Create dependable desktop software that makes complex work feel simple.",
     "cardSummary": "Develop reliable tools for real business workflows.",
-    "cardMeta": "10 weeks · 5 Oct 2026 · Live online",
+    "cardMeta": "12 weeks · 1 Jan 2026 · Live online & offline",
     "badge": [
       "LEARN BY DOING",
       "Live sessions + real projects"
@@ -358,7 +358,7 @@ export const coursesData: readonly Course[] = [
     "eyebrow": "COURSES / LIVE, INSTRUCTOR-LED",
     "summary": "Turn raw data into useful decisions. Learn to clean, explore and explain information through clear analysis and meaningful dashboards.",
     "cardSummary": "Turn raw data into useful insights and clear dashboards.",
-    "cardMeta": "8 weeks · 26 Oct 2026 · Live online",
+    "cardMeta": "12 weeks · 1 Jan 2026 · Live online & offline",
     "badge": [
       "LEARN BY DOING",
       "Live sessions + real projects"
