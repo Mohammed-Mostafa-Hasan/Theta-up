@@ -10,7 +10,7 @@ export const coursesData: readonly Course[] = [
     "eyebrow": "COURSES / LIVE, INSTRUCTOR-LED",
     "summary": "Turn attention into measurable growth. Build campaigns with a clear strategy, compelling content and meaningful data.",
     "cardSummary": "Plan campaigns that connect brands with the right people.",
-    "cardMeta": "6 weeks · 14 Sep 2026 · Live online",
+    "cardMeta": "comming soon · Live online & offline",
     "badge": [
       "LEARN BY DOING",
       "Live sessions + real projects"
@@ -68,7 +68,7 @@ export const coursesData: readonly Course[] = [
     "eyebrow": "COURSES / LIVE, INSTRUCTOR-LED",
     "summary": "Build thoughtful mobile experiences. Take a product from its first screen to a tested, release-ready application.",
     "cardSummary": "Build cross-platform apps from first screen to launch.",
-    "cardMeta": "10 weeks · 21 Sep 2026 · Live online",
+    "cardMeta": "comming soon",
     "badge": [
       "LEARN BY DOING",
       "Live sessions + real projects"
@@ -126,7 +126,7 @@ export const coursesData: readonly Course[] = [
     "eyebrow": "COURSES / LIVE, INSTRUCTOR-LED",
     "summary": "Design websites that feel clear, look distinctive and work beautifully on every screen.",
     "cardSummary": "Create responsive, accessible websites with confidence.",
-    "cardMeta": "12 weeks · 1 Jan 2026 · Live online & offline",
+    "cardMeta": "12 weeks · 1 Jan 2027 · Live online & offline",
     "badge": [
       "LEARN BY DOING",
       "Live sessions + real projects"
@@ -184,7 +184,7 @@ export const coursesData: readonly Course[] = [
     "eyebrow": "COURSES / LIVE, INSTRUCTOR-LED",
     "summary": "Create dependable desktop software that makes complex work feel simple.",
     "cardSummary": "Develop reliable tools for real business workflows.",
-    "cardMeta": "12 weeks · 1 Jan 2026 · Live online & offline",
+    "cardMeta": "comming soon",
     "badge": [
       "LEARN BY DOING",
       "Live sessions + real projects"
@@ -242,7 +242,7 @@ export const coursesData: readonly Course[] = [
     "eyebrow": "COURSES / LIVE, INSTRUCTOR-LED",
     "summary": "Design useful, intuitive digital products through research, prototyping and thoughtful visual systems.",
     "cardSummary": "Turn user insights into clear, intuitive digital products.",
-    "cardMeta": "8 weeks · 12 Oct 2026 · Live online",
+    "cardMeta": "comming soon",
     "badge": [
       "LEARN BY DOING",
       "Live sessions + real projects"
@@ -300,7 +300,7 @@ export const coursesData: readonly Course[] = [
     "eyebrow": "COURSES / LIVE, INSTRUCTOR-LED",
     "summary": "Build a practical understanding of AI. Explore machine learning, generative tools and responsible ways to turn ideas into working prototypes.",
     "cardSummary": "Build practical machine learning and generative AI projects.",
-    "cardMeta": "8 weeks · 19 Oct 2026 · Live online",
+    "cardMeta": "16 weeks · 1 Jan 2027 · Live online & offline",
     "badge": [
       "LEARN BY DOING",
       "Live sessions + real projects"
@@ -358,7 +358,7 @@ export const coursesData: readonly Course[] = [
     "eyebrow": "COURSES / LIVE, INSTRUCTOR-LED",
     "summary": "Turn raw data into useful decisions. Learn to clean, explore and explain information through clear analysis and meaningful dashboards.",
     "cardSummary": "Turn raw data into useful insights and clear dashboards.",
-    "cardMeta": "12 weeks · 1 Jan 2026 · Live online & offline",
+    "cardMeta": "12 weeks · 1 Jan 2027 · Live online & offline",
     "badge": [
       "LEARN BY DOING",
       "Live sessions + real projects"
