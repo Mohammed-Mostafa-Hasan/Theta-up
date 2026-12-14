@@ -1,0 +1,16 @@
+# Firebase App Hosting configuration (https://firebase.google.com/docs/app-hosting/configure)
+runConfig:
+  cpu: 1
+  memoryMiB: 512
+  minInstances: 0
+  maxInstances: 4
+  concurrency: 80
+
+env:
+  - variable: STORAGE_DRIVER
+    value: firestore
+  - variable: NEXT_PUBLIC_SITE_URL
+    value: https://thetaup.org
+    availability:
+      - BUILD
+      - RUNTIME
