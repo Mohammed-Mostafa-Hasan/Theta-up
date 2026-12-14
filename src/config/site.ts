@@ -23,7 +23,7 @@ export const siteConfig = {
   ] satisfies NavLink[],
   // TODO: replace with the real ThetaUP profile URLs.
   socials: [
-    { label: 'Facebook', short: 'f', href: 'https://www.facebook.com/' },
-    { label: 'LinkedIn', short: 'in', href: 'https://www.linkedin.com/' },
+    { label: 'Facebook', short: 'f', href: 'https://www.facebook.com/profile.php?id=61596811183459' },
+    { label: 'LinkedIn', short: 'in', href: 'https://www.linkedin.com/in/mohammed-mostafa-387382192/?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_contact_details%3Bl3JO6teRTXKFLlyauA029g%3D%3D' },
   ] satisfies SocialLink[],
 } as const;
