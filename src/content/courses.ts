@@ -10,7 +10,7 @@ export const coursesData: readonly Course[] = [
     "eyebrow": "COURSES / LIVE, INSTRUCTOR-LED",
     "summary": "Turn attention into measurable growth. Build campaigns with a clear strategy, compelling content and meaningful data.",
     "cardSummary": "Plan campaigns that connect brands with the right people.",
-    "cardMeta": "comming soon · Live online & offline",
+    "cardMeta": "coming soon register your interest · Live online & offline",
     "badge": [
       "LEARN BY DOING",
       "Live sessions + real projects"
@@ -48,7 +48,7 @@ export const coursesData: readonly Course[] = [
       }
     ],
     "cohort": {
-      "date": "14 September 2026",
+      "date": "coming soon register your interest · Live online & offline",
       "time": "18:00–20:00 UTC",
       "schedule": "Live online · Mon & Wed",
       "duration": "6 weeks",
@@ -68,7 +68,7 @@ export const coursesData: readonly Course[] = [
     "eyebrow": "COURSES / LIVE, INSTRUCTOR-LED",
     "summary": "Build thoughtful mobile experiences. Take a product from its first screen to a tested, release-ready application.",
     "cardSummary": "Build cross-platform apps from first screen to launch.",
-    "cardMeta": "comming soon",
+    "cardMeta": "coming soon register your interest",
     "badge": [
       "LEARN BY DOING",
       "Live sessions + real projects"
@@ -106,7 +106,7 @@ export const coursesData: readonly Course[] = [
       }
     ],
     "cohort": {
-      "date": "21 September 2026",
+      "date": "coming soon register your interest · Live online & offline",
       "time": "17:00–19:00 UTC",
       "schedule": "Live online · Mon & Wed",
       "duration": "10 weeks",
@@ -164,7 +164,7 @@ export const coursesData: readonly Course[] = [
       }
     ],
     "cohort": {
-      "date": "28 September 2026",
+      "date": "1 January 2027 ",
       "time": "18:00–20:00 UTC",
       "schedule": "Live online · Mon & Wed",
       "duration": "8 weeks",
@@ -184,7 +184,7 @@ export const coursesData: readonly Course[] = [
     "eyebrow": "COURSES / LIVE, INSTRUCTOR-LED",
     "summary": "Create dependable desktop software that makes complex work feel simple.",
     "cardSummary": "Develop reliable tools for real business workflows.",
-    "cardMeta": "comming soon",
+    "cardMeta": "coming soon register your interest",
     "badge": [
       "LEARN BY DOING",
       "Live sessions + real projects"
@@ -222,7 +222,7 @@ export const coursesData: readonly Course[] = [
       }
     ],
     "cohort": {
-      "date": "5 October 2026",
+      "date": "1 January 2027",
       "time": "16:00–18:00 UTC",
       "schedule": "Live online · Mon & Wed",
       "duration": "10 weeks",
@@ -242,7 +242,7 @@ export const coursesData: readonly Course[] = [
     "eyebrow": "COURSES / LIVE, INSTRUCTOR-LED",
     "summary": "Design useful, intuitive digital products through research, prototyping and thoughtful visual systems.",
     "cardSummary": "Turn user insights into clear, intuitive digital products.",
-    "cardMeta": "comming soon",
+    "cardMeta": "coming soon register your interest",
     "badge": [
       "LEARN BY DOING",
       "Live sessions + real projects"
@@ -280,7 +280,7 @@ export const coursesData: readonly Course[] = [
       }
     ],
     "cohort": {
-      "date": "12 October 2026",
+      "date": "Coming soon . Register your interset",
       "time": "18:00–20:00 UTC",
       "schedule": "Live online · Mon & Wed",
       "duration": "8 weeks",
@@ -338,7 +338,7 @@ export const coursesData: readonly Course[] = [
       }
     ],
     "cohort": {
-      "date": "19 October 2026",
+      "date": "1 January 2027",
       "time": "18:00–20:00 UTC",
       "schedule": "Live online · Mon & Wed",
       "duration": "8 weeks",
@@ -396,7 +396,7 @@ export const coursesData: readonly Course[] = [
       }
     ],
     "cohort": {
-      "date": "26 October 2026",
+      "date": "1 January 2027",
       "time": "18:00–20:00 UTC",
       "schedule": "Live online · Mon & Wed",
       "duration": "8 weeks",
